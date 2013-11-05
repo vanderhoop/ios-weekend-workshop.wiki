@@ -11,3 +11,4 @@
 [Stackoverflow](http://stackoverflow.com/)  
 [Tutorials by Ray Wanderlich](http://www.raywenderlich.com/)  
 [Objc.io](http://www.objc.io/)  
+[iOS Dev Weekly](http://iosdevweekly.com/)  
