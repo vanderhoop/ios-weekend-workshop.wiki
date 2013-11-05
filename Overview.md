@@ -1,5 +1,3 @@
-Registration and additional information is available on the General Assembly [website](https://generalassemb.ly/education/ios-app-programming-workshop-part-i/new-york-city/3015). 
-
 ####Prerequisites
 
 Some prior experience with programming is recommended, any language, as long as you are familiar with defining functions and basic logical statements. A Mac computer is necessary with OSX Mountain Lion or greater installed. Students must download X-Code 5.x prior to the first class.
