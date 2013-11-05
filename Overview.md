@@ -1,4 +1,8 @@
-####Session 1
+####Prerequisites
+
+Some prior experience with programming is recommended, any language, as long as you are familiar with defining functions and basic logical statements. A Mac computer is necessary with OSX Mountain Lion or greater installed. Students must download X-Code 5.x prior to the first class.
+
+####Day 1
 
 Introduction to Xcode, documentation, learning resources
 
@@ -10,7 +14,7 @@ Intro to the AppDelegate, class creation, property declaration, and Interface Bu
 
 Using the UIViewController and UITableView classes, and the delegate design pattern
 
-####Session 2
+####Day 2
 
 Populating UITableView with dummy data
 
