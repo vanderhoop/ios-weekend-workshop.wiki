@@ -9,9 +9,10 @@
 
 ####Other Resources
 [Stackoverflow](http://stackoverflow.com/)  
-[Tutorials by Ray Wanderlich](http://www.raywenderlich.com/)  
-[Objc.io](http://www.objc.io/)  
 [iOS Dev Weekly](http://iosdevweekly.com/)  
+[Objc.io](http://www.objc.io/)  
+[NSHipster](http://nshipster.com/)  
+[Tutorials by Ray Wanderlich](http://www.raywenderlich.com/)  
 
 ####Books
 [Objective-C Programming: The Big Nerd Ranch Guide](http://www.amazon.com/Objective-C-Programming-Ranch-Guide-Guides/dp/0321706285/ref=sr_1_1?ie=UTF8&qid=1384632166&sr=8-1&keywords=objective+c+programming)  
