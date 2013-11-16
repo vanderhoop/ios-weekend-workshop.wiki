@@ -22,6 +22,8 @@
 
 ####Prerequisites
 * Some prior experience with object oriented programming is recommended, any language, as long as you are familiar with defining functions and basic logical statements
-* A Mac computer is necessary with a Mac OS X Mountain Lion or greater installed
-* Students must download X-Code 5 prior to the first class
 * Familiarity with `git` will come in handy but is not necessary
+
+####Preparation
+* Students must bring a Mac with OSX Mountain Lion or greater installed
+* Students must download X-Code 5 prior to the first class
