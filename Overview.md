@@ -20,10 +20,10 @@
 * We'll use the iOS simulator exclusively (we wont build to a device as you need an [Apple Developer account](https://developer.apple.com/) to do so)
 * We'll work in pairs (each person will write their own code, partners will be a resource if/when you get stuck)
 
-####Prerequisites
+####Prereqs
 * Some prior experience with object oriented programming is recommended, any language, as long as you are familiar with defining functions and basic logical statements
 * Familiarity with `git` will come in handy but is not necessary
 
-####Preparation
+####Prep
 * Students must bring a Mac with OSX Mountain Lion or greater installed
 * Students must download X-Code 5 prior to the first class
