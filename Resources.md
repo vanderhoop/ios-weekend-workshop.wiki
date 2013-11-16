@@ -12,3 +12,7 @@
 [Tutorials by Ray Wanderlich](http://www.raywenderlich.com/)  
 [Objc.io](http://www.objc.io/)  
 [iOS Dev Weekly](http://iosdevweekly.com/)  
+
+####Books
+[Objective-C Programming: The Big Nerd Ranch Guide](http://www.amazon.com/Objective-C-Programming-Ranch-Guide-Guides/dp/0321706285/ref=sr_1_1?ie=UTF8&qid=1384632166&sr=8-1&keywords=objective+c+programming)  
+[iOS Programming: The Big Nerd Ranch Guide](http://www.amazon.com/iOS-Programming-Ranch-Edition-Guides/dp/0321821521/ref=sr_1_1?ie=UTF8&qid=1384632230&sr=8-1&keywords=ios+development)  
