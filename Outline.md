@@ -1,24 +1,24 @@
-.0. [Outline]()
+[Outline]()
 
 Intro
 ---
 
--1 [Intro]()
+[Intro](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Intro)
 
--2 [Resources]()
+[Resources]()
 
 iOS Basics
 ---
 
-.3. [Xcode Basics]()
+[Xcode Basics]()
 
-4. [Objective C Basics]()
+[Objective C Basics]()
 
-5. [Model-View-Controller]()
+[Model-View-Controller]()
 
 WorkshopApp
 ---
 
-6. [AppDelegate]()
+[AppDelegate]()
 
-7. [UIViewController]()
+[UIViewController]()
