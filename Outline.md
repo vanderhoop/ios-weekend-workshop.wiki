@@ -3,9 +3,9 @@
 Intro
 ---
 
-.1. [Intro]()
+-1 [Intro]()
 
-.2. [Resources]()
+-2 [Resources]()
 
 iOS Basics
 ---
