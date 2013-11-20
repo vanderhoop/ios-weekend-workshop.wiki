@@ -27,3 +27,5 @@ WorkshopApp
 
 [UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
 
+[MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
+
