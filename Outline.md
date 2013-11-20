@@ -16,17 +16,21 @@ iOS Basics
 
 [Xcode: Debugging](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode:-Debugging)
 
-[Objc: Roots]()
+[Objc: Roots](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Roots)
 
-[Objc: Hello, World]()
+[Objc: Hello, World](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Hello,-World)
 
-[Objc: Variables and Types]()
+[Objc: Variables and Types](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Variables-and-Types)
 
-[Objc: Conditionals]()
+[Objc: Conditionals](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Conditionals)
 
-[Objc: Loops]()
+[Objc: Loops](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Loops)
 
-[Objc: Dictionaries]()
+[Objc: Dictionaries](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Dictionaries)
+
+[Objc: Classes](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Classes)
+
+[Objc: Instances](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objc:-Instances)
 
 [Model-View-Controller](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/The-MVC-Design-Pattern)
 
