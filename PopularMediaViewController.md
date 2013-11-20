@@ -33,6 +33,8 @@ A blank `UIViewController` subclass:
 @end
 ```
 
+Instantiating and adding your `UIViewController` subclass to the view hierarchy:
+
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
