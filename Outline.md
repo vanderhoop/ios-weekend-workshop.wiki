@@ -10,7 +10,11 @@ Intro
 iOS Basics
 ---
 
-[Xcode Basics](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode-Basics)
+[Xcode: Creating a New Project]()
+
+[Xcode: Building, Cleaning, Running]()
+
+[Xcode: Debugging](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode:-Debugging)
 
 [Objective C Basics](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objective-C-Basics)
 
