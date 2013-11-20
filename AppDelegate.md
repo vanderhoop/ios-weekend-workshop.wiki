@@ -2,7 +2,8 @@ We're going to build a small App, optimized for 3.5" and 4" iPhones, that downlo
 
 ![WorkshopApp](http://alfiehanssen.com/images/ios-workshop/workshop-app.png)
 
-###AppDelegate
+
+Main.m
 
 ```objc
 int main(int argc, char * argv[])
@@ -14,6 +15,18 @@ int main(int argc, char * argv[])
 ```
 
 Run the application.
+
+AppDelegate.h
+
+```objc
+#import <UIKit/UIKit.h>
+
+@interface AppDelegate : UIResponder <UIApplicationDelegate>
+
+@property (strong, nonatomic) UIWindow *window;
+
+@end
+```
 
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
