@@ -23,3 +23,7 @@ WorkshopApp
 
 [PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
 
+[Interface Builder](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Interface-Builder)
+
+[UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
+
