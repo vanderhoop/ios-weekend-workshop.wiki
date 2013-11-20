@@ -1,24 +1,25 @@
-[Outline]()
+[Outline](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Outline)
 
 Intro
 ---
 
 [Intro](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Intro)
 
-[Resources]()
+[Resources](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Resources)
 
 iOS Basics
 ---
 
-[Xcode Basics]()
+[Xcode Basics](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode-Basics)
 
-[Objective C Basics]()
+[Objective C Basics](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objective-C-Basics)
 
-[Model-View-Controller]()
+[Model-View-Controller](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/The-MVC-Design-Pattern)
 
 WorkshopApp
 ---
 
-[AppDelegate]()
+[AppDelegate](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/AppDelegate)
 
-[UIViewController]()
+[PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
+
