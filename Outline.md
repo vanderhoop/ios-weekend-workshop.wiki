@@ -37,15 +37,16 @@ iOS Basics
 WorkshopApp
 ---
 
-[wApp: AppDelegate](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/AppDelegate)
+[AppDelegate](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/AppDelegate)
 
-[wApp: UIViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UIViewController)
+[UIViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UIViewController)
 
-[wApp: PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
+[PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
 
-[wApp: Interface Builder](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Interface-Builder)
+[Interface Builder](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Interface-Builder)
 
-[wApp: UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
+[UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
 
-[wApp: MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
+[MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
 
+[The Instagram API](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/The-Instagram-API)
