@@ -1,5 +1,3 @@
-###Interface Builder and UITableView
-
 Setup the `UITableView` `IBOutlet`:
 
 ![Interface Building Library](http://alfiehanssen.com/images/ios-workshop/xib-library.png)
