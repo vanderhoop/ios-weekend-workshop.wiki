@@ -10,13 +10,23 @@ Intro
 iOS Basics
 ---
 
-[Xcode: Creating a New Project]()
+[Xcode: Creating a New Project](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode:-Creating-a-New-Project)
 
-[Xcode: Building, Cleaning, Running]()
+[Xcode: Building, Cleaning, Running](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode:-Building,-Cleaning,-Running)
 
 [Xcode: Debugging](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Xcode:-Debugging)
 
-[Objective C Basics](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Objective-C-Basics)
+[Objc: Roots]()
+
+[Objc: Hello, World]()
+
+[Objc: Variables and Types]()
+
+[Objc: Conditionals]()
+
+[Objc: Loops]()
+
+[Objc: Dictionaries]()
 
 [Model-View-Controller](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/The-MVC-Design-Pattern)
 
