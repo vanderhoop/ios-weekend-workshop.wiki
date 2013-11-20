@@ -1,13 +1,13 @@
 [Outline](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Outline)
 
+[Download the Public Repo](https://github.com/alfiehanssen/ios-weekend-workshop)
+
 Intro
 ---
 
 [Intro](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Intro)
 
 [Resources](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Resources)
-
-[The Repo](https://github.com/alfiehanssen/ios-weekend-workshop)
 
 iOS Basics
 ---
