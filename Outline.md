@@ -37,13 +37,15 @@ iOS Basics
 WorkshopApp
 ---
 
-[AppDelegate](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/AppDelegate)
+[wApp: AppDelegate](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/AppDelegate)
 
-[PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
+[wApp: UIViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UIViewController)
 
-[Interface Builder](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Interface-Builder)
+[wApp: PopularMediaViewController](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/PopularMediaViewController)
 
-[UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
+[wApp: Interface Builder](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Interface-Builder)
 
-[MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
+[wApp: UITableView](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/UITableView)
+
+[wApp: MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
 
