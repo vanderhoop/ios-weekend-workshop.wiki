@@ -3,6 +3,8 @@ int main(int argc, char * argv[])
 {
     @autoreleasepool {
  
+        // ...
+
         NSArray *numbers = @[@10, @20, @25, @100];
         
         float sum = 0.0f;
