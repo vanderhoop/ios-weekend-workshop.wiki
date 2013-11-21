@@ -1,5 +1,3 @@
-###Objective C's Roots
-
 ```c
 struct Tree {
     int age;
