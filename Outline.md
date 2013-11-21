@@ -1,6 +1,6 @@
 [Outline](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Outline)
 
-[Download the Public Repo](https://github.com/alfiehanssen/ios-weekend-workshop)
+[Download the Repo](https://github.com/alfiehanssen/ios-weekend-workshop)
 
 Intro
 ---
