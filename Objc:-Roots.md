@@ -1,6 +1,6 @@
 ###Objective C's Roots
 
-What is an object? What is a C `struct`? What would we do without them?
+What is an object?
 
 ```c
 struct Tree {
