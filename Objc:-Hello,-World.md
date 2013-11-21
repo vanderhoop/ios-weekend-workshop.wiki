@@ -1,7 +1,5 @@
 (Note: all of the below code snippets are from the `ObjcBasics` project in this [repo](https://github.com/alfiehanssen/ios-weekend-workshop)).
 
-Let's replicate the "Hello, World" functionality of our Command Line Tool in this iOS/Objective C project. 
-
 ![Create an Empty iOS Application](http://alfiehanssen.com/images/ios-workshop/empty-application.png)
 
 The "Project Navigator":
