@@ -1,7 +1,5 @@
 ###Objective C's Roots
 
-What is an object?
-
 ```c
 struct Tree {
     int age;
