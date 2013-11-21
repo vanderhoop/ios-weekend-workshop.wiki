@@ -26,9 +26,10 @@
 * Build bigger and badder apps based on the foundational material we cover 
 
 ####Format
-* As we progress, we'll gradually shift from a lecture-y format to a work session format, and from copying code to authoring code
+* As we progress, we'll gradually shift from a lecture-y format to a work session format, and from copying code to authoring code (day 1, day 2)
 * We'll work in pairs (each person will write their own code, partners will be a resource if/when you get stuck)
 * We'll use the iOS simulator exclusively (we wont build to a device as you need an [Apple Developer account](https://developer.apple.com/) to do so)
+* It might be helpful to take notes throughout
 
 ####Prereqs
 * Some prior experience with object oriented programming is recommended, any language, as long as you are familiar with defining functions and basic logical statements
