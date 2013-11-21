@@ -1,4 +1,8 @@
 ```objc
+int main(int argc, char * argv[])
+{
+    @autoreleasepool {
+
         // ...
             
         BOOL hasPrettyLongName = NO;
@@ -19,4 +23,3 @@
 ```
 2013-11-17 14:41:37.519 ObjcBasics[13163:a0b] Is my name pretty long? 0 (5 characters)
 ```
-
