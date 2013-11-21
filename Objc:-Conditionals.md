@@ -1,7 +1,5 @@
 ```objc
-int main(int argc, char * argv[])
-{
-    @autoreleasepool {
+        // ...
             
         BOOL hasPrettyLongName = NO;
         
