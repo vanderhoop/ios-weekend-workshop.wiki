@@ -52,3 +52,6 @@ WorkshopApp
 [MediaManager](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaManager)
 
 [The Instagram API](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/The-Instagram-API)
+
+[Response Parsing, Error Handling](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling)
+
