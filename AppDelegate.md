@@ -14,8 +14,6 @@ int main(int argc, char * argv[])
 }
 ```
 
-Run the application.
-
 AppDelegate.h
 
 ```objc
