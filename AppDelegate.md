@@ -40,5 +40,3 @@ AppDelegate.m
     return YES;
 }
 ```
-
-Run the application, note the new `backgroundColor`. 
