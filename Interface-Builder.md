@@ -12,7 +12,7 @@ Setup the `UITableView` `IBOutlet`:
 [UITableView Delegate Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDelegate_Protocol/Reference/Reference.html#//apple_ref/occ/intf/UITableViewDelegate)  
 [UITableView Datasource Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDataSource_Protocol/Reference/Reference.html)  
 
-Add the relevant `UITableView` `delegate` and `datasource` protocol methods:
+Add the relevant `delegate` and `datasource` protocol methods:
 
 ```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
