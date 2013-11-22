@@ -33,3 +33,18 @@ MediaObject.m
 
 // parseImageURL...
 ```
+
+Check your work:
+
+MediaManager.m
+
+```objc
+for (NSDictionary *mediaDictionary in data) {
+    MediaObject *mediaObject = [[MediaObject alloc] initWithDictionary:mediaDictionary];
+    [mediaObjects addObject:mediaObject];
+
+    NSLog(@"username: %@", mediaObject.username);
+    NSLog(@"caption: %@", mediaObject.caption);
+    NSLog(@"imageURL: %@", mediaObject.imageURL);
+}
+```
