@@ -3,7 +3,7 @@ Setup the `UITableView` `IBOutlet`:
 ![Interface Building Library](http://alfiehanssen.com/images/ios-workshop/xib-library.png)
 
 ```objc
-@interface PopularMediaViewController ()
+@interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
 @property (nonatomic, strong) IBOutlet UITableView *tableView;
 @end
 ```
