@@ -4,14 +4,14 @@ You should have something like this:
 NSURLSessionDataTask *task = [session dataTaskWithRequest:request completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
     
     if (error) {
-        NSLog(error.localizedDescription);
+        NSLog(@"error! %@", error.localizedDescription);
     } else {
         
         NSDictionary *dictionary = [NSJSONSerialization JSONObjectWithData:data
                                                                    options:NSJSONReadingAllowFragments
                                                                      error:&error];
         if (error){
-            NSLog(error.localizedDescription);
+            NSLog(@"error! %@", error.localizedDescription);
         } else {
             NSHTTPURLResponse *httpResponse = (NSHTTPURLResponse *)response;
             if (httpResponse.statusCode == 200) {
