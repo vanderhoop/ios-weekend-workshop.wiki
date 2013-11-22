@@ -12,9 +12,9 @@ NSURLSessionDataTask *task = [session dataTaskWithRequest:request completionHand
         convert data into an NSDictionary using the NSJSONSerialization class's method JSONObjectWithData:options:error:
 
         if JSON conversion generated an error, print it
-        else check that response.statusCode == 200
+        else  
 
-            if 200, print the dictionary
+            if response.statusCode == 200, print the dictionary
             else print "error"   
 }];
 ```
