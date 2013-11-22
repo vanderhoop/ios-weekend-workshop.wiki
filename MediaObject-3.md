@@ -1,3 +1,4 @@
+Use the [Instagram response](http://instagram.com/developer/endpoints/media/#get_media_popular) as a reference:
 
 ```objc
 - (id)initWithDictionary:(NSDictionary *)dictionary
