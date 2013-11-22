@@ -39,7 +39,7 @@ NSError+Extensions.m
 
 + (NSError *)errorFromResponse:(NSDictionary *)response
 {
-    int code = 404;
+    int code = 666;
     NSString *type = @"Unknown";
     NSString *message = @"An error occurred";
     
