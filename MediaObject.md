@@ -62,7 +62,9 @@ if (httpResponse.statusCode == 200) {
 {
     NSMutableArray * mediaObjects = [NSMutableArray array];
     
-    // Convert dictionaries into instances of the MediaObject class
+    // If the response contains the key "data"
+    // Store it in an NSArray, loop through it and convert its contents (dictionaries)
+    // Into instances of the MediaObject class
     // ...
 
     return mediaObjects;
