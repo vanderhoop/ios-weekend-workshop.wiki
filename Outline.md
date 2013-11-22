@@ -67,5 +67,4 @@ WorkshopApp
 
 [MediaObject 4](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaObject-4)
 
-[]()
-
+[Next section...]()
