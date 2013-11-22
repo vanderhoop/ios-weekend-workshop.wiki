@@ -4,8 +4,6 @@ Create an `NSObject` subclass named `MediaManager`.
 
 Add to it a method named `- (void)fetchPopularMedia;` that does nothing for the time being.
 
-Now, what do we need to do to use `MediaManager` in our `PopularMediaViewController`?
-
 ```objc
 #import "MediaManager.h"
 
