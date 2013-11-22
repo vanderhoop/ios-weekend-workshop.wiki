@@ -56,3 +56,14 @@ WorkshopApp
 [Response Parsing, Error Handling 1](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling-1)
 
 [Response Parsing, Error Handling 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling-2)
+
+[An Error Category](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/An-Error-Category)
+
+[MediaObject 1](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaObject-1)
+
+[MediaObject 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaObject-2)
+
+[MediaObject 3](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/MediaObject-3)
+
+[]()
+
