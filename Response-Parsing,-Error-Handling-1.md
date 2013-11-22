@@ -15,6 +15,6 @@ NSURLSessionDataTask *task = [session dataTaskWithRequest:request completionHand
         else  
 
             if response.statusCode == 200, print the dictionary
-            else print "error"   
+            else print the dictionary   
 }];
 ```
