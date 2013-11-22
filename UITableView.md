@@ -5,7 +5,6 @@ The App will crash unless we fill in the `delegate` and `datasource` methods wit
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
-    NSString *placeholder = @"Cell title";
     UIViewController *vc = [[UIViewController alloc] init];
     [self.navigationController pushViewController:vc animated:YES];
 }
