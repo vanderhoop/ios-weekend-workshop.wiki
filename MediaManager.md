@@ -1,9 +1,5 @@
 The MediaManager is a "controller" class that will be responsible for fetching data from the [Instagram API](http://instagram.com/developer/endpoints/media/#get_media_popular) and converting it into "model" objects. PopularMediaViewController and ImageViewController will each contain an instance of MediaManager. They will ask those instances to return the relevant data in the appropriate format. 
 
-Create a "Server" group and an `NSObject` subclass named `MediaManager`.
-
-Add to it a method named `- (void)fetchPopularMedia;` that does nothing for the time being.
-
 ```objc
 #import "MediaManager.h"
 
