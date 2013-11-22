@@ -1,4 +1,40 @@
-We're going to add a new method to `MediaManager` called `mediaFromResponse:` to handle this parsing:
+MediaObject.h
+
+```objc
+#import <Foundation/Foundation.h>
+
+@interface MediaObject : NSObject
+
+@property (nonatomic, strong) NSString *username;
+// Add properties for caption and imageURL here too
+
+- (id)initWithDictionary:(NSDictionary *)dictionary;
+
+@end
+```
+
+MediaObject.m
+
+```objc
+#import "MediaObject.h"
+
+@implementation MediaObject
+
+- (id)initWithDictionary:(NSDictionary *)dictionary
+{
+    self = [super init];
+    if (self) {
+        
+        self.username = nil;
+        self.caption = nil;
+        self.imageURL = nil;
+    
+    }
+    return self;
+}
+```
+
+MediaManager.m
 
 ```objc
 if (httpResponse.statusCode == 200) {
@@ -27,16 +63,6 @@ if (httpResponse.statusCode == 200) {
     NSMutableArray * mediaObjects = [NSMutableArray array];
     
     // Convert dictionaries into instances of the MediaObject class
-    
-    NSArray *data = [response valueForKey:@"data"];
-    if (data && (NSNull *)data != [NSNull null]) {
-        for (NSDictionary *mediaDictionary in data) {
-            MediaObject *mediaObject = [[MediaObject alloc] initWithDictionary:mediaDictionary];
-            [mediaObjects addObject:mediaObject];
-        }
-    }
-    
-    // Sort mediaObjects alphabetically by username
     // ...
 
     return mediaObjects;
