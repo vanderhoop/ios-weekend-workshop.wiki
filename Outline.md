@@ -55,4 +55,4 @@ WorkshopApp
 
 [Response Parsing, Error Handling (1)](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling-(1))
 
-[Response Parsing, Error Handling (2)](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling-(2))
+[Response Parsing, Error Handling 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Response-Parsing,-Error-Handling 1)
