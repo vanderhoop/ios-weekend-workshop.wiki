@@ -1,5 +1,4 @@
 
-
 ```objc
 - (id)initWithDictionary:(NSDictionary *)dictionary
 {
@@ -27,6 +26,7 @@
     return username;
 }
 
-// ...
+// parseCaption...
 
+// parseImageURL...
 ```
