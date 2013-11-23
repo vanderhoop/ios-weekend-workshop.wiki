@@ -21,3 +21,5 @@ int main(int argc, char * argv[])
 ```
 
 Note: this code snippet is from the `CommandTool` project in this [repo](https://github.com/alfiehanssen/ios-weekend-workshop).
+
+![Tree Struct in the Debugger](http://alfiehanssen.com/images/ios-workshop/tree-debug.png)
