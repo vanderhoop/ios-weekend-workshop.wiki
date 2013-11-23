@@ -8,6 +8,8 @@
 - (void)fetchPopularMediaWithCompletionBlock: // Fill in the block declaration here...
 
 // Your block argument should itself accept 2 arguments, an NSArray of MediaObjects and an NSError
+// Remember to modify the method signature in the header and implementation files
+// And remember to change how it's invoked in PopularMediaViewController too
 ```
 
 Use the docs and the `dataTaskWithRequest:completionHandler:` declaration for reference:
