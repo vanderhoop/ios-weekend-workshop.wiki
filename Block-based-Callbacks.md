@@ -1,0 +1,3 @@
+[NSURLSession Class Ref](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSURLSession_class/Introduction/Introduction.html)
+
+[NSURLSessionDataTask + `dataTaskWithRequest:completionHandler:`](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSURLSession_class/Introduction/Introduction.html#//apple_ref/occ/instm/NSURLSession/dataTaskWithRequest:completionHandler:)
