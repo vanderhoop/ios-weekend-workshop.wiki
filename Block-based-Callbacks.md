@@ -6,16 +6,15 @@
 - (NSURLSessionDataTask *)dataTaskWithRequest:(NSURLRequest *)request completionHandler:(void (^)(NSData *data, NSURLResponse *response, NSError *error))completionHandler;
 ```
 
-Use the above method declaration and docs to convert...
+Use the above method declaration and docs to convert the `fetchPopularMedia` method into one that accepts a block argument that itself accepts 2 arguments, an array of MediaObjects and an NSError...
 
 ```objc
+// Convert this...
+
 - (void)fetchPopularMedia;
-```
 
-...into a method that accepts a block argument that itself accepts 2 arguments, an array of MediaObjects and an NSError:
+// Into something like this...
 
-```objc
 - (void)fetchPopularMediaWithCompletionBlock: // Fill in the block declaration here...
-
 ```
 
