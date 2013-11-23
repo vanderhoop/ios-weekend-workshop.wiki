@@ -1,5 +1,3 @@
-[Outline](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Outline)
-
 Intro
 ---
 
