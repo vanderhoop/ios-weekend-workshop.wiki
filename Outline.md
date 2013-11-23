@@ -5,7 +5,7 @@ Intro
 
 [Download the Repo](https://github.com/alfiehanssen/ios-weekend-workshop)
 
-[Overview](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Intro)
+[Overview](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Overview)
 
 [Resources](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Resources)
 
