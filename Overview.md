@@ -1,11 +1,3 @@
-###Group intros
-
-* What got you interested in this class?
-* What's your day job / night job / side project?
-* Do you have any prior programming experience? What languages / types of projects?
-
-###Workshop overview
-
 ####Big picture
 * Intro to Objective-C and iOS App development
 * We're going to build a small App, optimized for 3.5" and 4" iPhones, that downloads, displays and allows users to browse "popular media" from Instagram. It'll look something like this:
