@@ -1,6 +1,8 @@
 Setup the `UITableView` `IBOutlet`:
 
-![Interface Building Library](http://alfiehanssen.com/images/ios-workshop/xib-library.png)
+![Interface Builder Library](http://alfiehanssen.com/images/ios-workshop/xib-library.png)
+
+![tableView xib](http://alfiehanssen.com/images/ios-workshop/tableview-xib.png)
 
 ```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
