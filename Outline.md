@@ -74,3 +74,8 @@ WorkshopApp
 [Sorting Alphabetically 1](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Sorting-Alphabetically-1)
 
 [Sorting Alphabetically 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Sorting-Alphabetically-2)
+
+[Block-based Callbacks](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Block-based-Callbacks)
+
+[Invoking Blocks](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Invoking-Blocks)
+
