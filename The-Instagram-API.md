@@ -21,7 +21,8 @@
     
     __weak MediaManager * weakSelf = self;
     NSURLSession *session = [NSURLSession sharedSession];
-    NSURLSessionDataTask *task = [session dataTaskWithURL:URL completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
+    NSURLSessionDataTask *task = [session dataTaskWithURL:URL 
+                                        completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
         NSLog(@"Response: %@", response);        
     }];
     [task resume];
