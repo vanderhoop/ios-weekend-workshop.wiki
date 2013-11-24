@@ -34,7 +34,6 @@ MediaManager.h
 
             if (media) {
                 self.mediaObjects = media;
-                [self.tableView reloadData];
             
             } else {
                 UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"Uh Oh!"
