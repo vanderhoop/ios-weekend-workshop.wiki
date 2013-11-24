@@ -85,3 +85,4 @@ WorkshopApp
 
 [Displaying MediaObjects 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Displaying-MediaObjects-2)
 
+[Displaying MediaObjects 3](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Displaying-MediaObjects-3)
