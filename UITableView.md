@@ -1,6 +1,3 @@
-The [delegate design pattern](https://developer.apple.com/library/ios/documentation/general/conceptual/DevPedia-CocoaCore/Delegation.html)  
-[Delegates and Data Sources](https://developer.apple.com/library/ios/documentation/general/conceptual/CocoaEncyclopedia/DelegatesandDataSources/DelegatesandDataSources.html#//apple_ref/doc/uid/TP40010810-CH11)
-
 The App will crash unless we fill in the `delegate` and `datasource` methods with some placeholder data:
 
 ```objc
@@ -36,4 +33,5 @@ The App will crash unless we fill in the `delegate` and `datasource` methods wit
 ```
 
 [UITableViewCell Class Ref](https://developer.apple.com/LIBRARY/IOS/documentation/UIKit/Reference/UITableViewCell_Class/Reference/Reference.html)  
-
+The [delegate design pattern](https://developer.apple.com/library/ios/documentation/general/conceptual/DevPedia-CocoaCore/Delegation.html)  
+[Delegates and Data Sources](https://developer.apple.com/library/ios/documentation/general/conceptual/CocoaEncyclopedia/DelegatesandDataSources/DelegatesandDataSources.html#//apple_ref/doc/uid/TP40010810-CH11)
