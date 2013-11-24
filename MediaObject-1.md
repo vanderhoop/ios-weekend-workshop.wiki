@@ -38,6 +38,9 @@ MediaObject.m
 MediaManager.m
 
 ```objc
+@implementation MediaManager
+
+#pragma mark - Networking
 
 - (void)fetchPopularMedia
 {
