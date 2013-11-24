@@ -31,7 +31,6 @@
 ```
 
 [NSURL Class Ref](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSURL_Class/Reference/Reference.html)  
-[NSURLRequest Class Ref](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSURLRequest_Class/Reference/Reference.html)  
 [NSURLSession Class Ref](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSURLSession_class/Introduction/Introduction.html)  
 [NSURLSessionDataTask Class Ref](https://developer.apple.com/librarY/mac/documentation/Foundation/Reference/NSURLSessionDataTask_class/Reference/Reference.html)  
 [NSURLResponse Class Ref](https://developer.apple.com/library/mac/documentation/cocoa/reference/foundation/classes/NSURLResponse_Class/Reference/Reference.html)  
