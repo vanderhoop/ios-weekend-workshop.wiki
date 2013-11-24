@@ -1,25 +1,24 @@
 ```objc
 completionBlock(media, nil);
 
-completionBlock(nil, error);
+completionBlock(nil, errorString);
 
 ```
 
-Instead of NSLogging your errors and array, invoke your `completionBlock` and pass the error and array as arguments:
+Instead of NSLogging your errors and array, invoke your `completionBlock` and pass the errorString and array as arguments:
 
 ```objc
-- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSError *error))completionBlock
+- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSString *errorString))completionBlock
 {
     NSString * endpoint = [NSString stringWithFormat:@"%@%@", POPULAR_MEDIA_ENDPOINT, INSTAGRAM_CLIENT_ID];
     
     NSURL *URL = [NSURL URLWithString:endpoint];
-    NSURLRequest *request = [NSURLRequest requestWithURL:URL];
     
     // Use an NSURLSessionDataTask to asynchronously fetch JSON from Instagram's "popular media" endpoint
     
     __weak MediaManager * weakSelf = self;
     NSURLSession *session = [NSURLSession sharedSession];
-    NSURLSessionDataTask *task = [session dataTaskWithRequest:request completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
+    NSURLSessionDataTask *task = [session dataTaskWithURL:URL completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
         
         // Check for errors related to the request and response
         // Call the requisite delegate methods
@@ -39,8 +38,7 @@ Instead of NSLogging your errors and array, invoke your `completionBlock` and pa
                     NSArray *media = [weakSelf mediaFromResponse:dictionary];
                     NSLog(@"Success! %@", media);
                 } else {
-                    error = [NSError errorFromResponse:dictionary];
-                    NSLog(@"Error: %@", error.localizedDescription);
+                    NSLog(@"Error: An error occurred!");
                 }
             }
         }
