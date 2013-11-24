@@ -3,7 +3,7 @@ And log the error and mediaArray arguments in your `completionBlock` in PopularM
 ```objc
 - (void)updateContent
 {
-    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media, NSError *error) {
+    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media, NSString *errorString) {
 
         dispatch_sync(dispatch_get_main_queue(), ^{
 
@@ -11,9 +11,9 @@ And log the error and mediaArray arguments in your `completionBlock` in PopularM
                 
                 // NSLog media here...
 
-            } else if (error) {
+            } else if (errorString) {
 
-                // NSLog error.localizedDescription here...
+                // NSLog errorString here...
 
             }
         });
