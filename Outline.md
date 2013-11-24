@@ -86,3 +86,11 @@ WorkshopApp
 [Displaying MediaObjects 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Displaying-MediaObjects-2)
 
 [Displaying MediaObjects 3](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Displaying-MediaObjects-3)
+
+[ImageViewController 1](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/ImageViewController-1)
+
+[ImageViewController 2](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/ImageViewController-2)
+
+[ImageViewController 3](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/ImageViewController-3)
+
+[ImageViewController 4](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/ImageViewController-4)
