@@ -1,8 +1,8 @@
+Use the [Instagram response](http://instagram.com/developer/endpoints/media/#get_media_popular) as a reference:
+
 MediaObject.m
 
 ```objc
-@implementation MediaObject
-
 - (id)initWithDictionary:(NSDictionary *)dictionary
 {
     self = [super init];
@@ -23,44 +23,28 @@ MediaObject.m
 - (NSString *)parseUsername:(NSDictionary *)dictionary
 {
     NSString * username = @"-";
-    NSDictionary *userDict = [dictionary valueForKey:@"user"];
-    if (userDict && (NSNull *)userDict != [NSNull null]) {
-        NSString * tempUsername = [userDict valueForKey:@"username"];
-        if (tempUsername && (NSNull *)tempUsername != [NSNull null]) {
-            username = tempUsername;
-        }
-    }
+
+    // ...
+
     return username;
 }
 
-- (NSString *)parseCaption:(NSDictionary *)dictionary
-{
-    NSString * caption = @"-";
-    NSDictionary *tempCaption = [dictionary valueForKey:@"caption"];
-    if (tempCaption && (NSNull *)tempCaption != [NSNull null]) {
-        NSString * title = [tempCaption valueForKey:@"text"];
-        if (title && (NSNull *)title != [NSNull null]) {
-            caption = title;
-        }
-    }
-    return caption;
-}
+// parseCaption...
 
-- (NSURL *)parseImageURL:(NSDictionary *)dictionary
-{
-    NSString *urlString = @"";
-    NSDictionary *images = [dictionary valueForKey:@"images"];
-    if (images && (NSNull *)images != [NSNull null]) {
-        NSDictionary * imageDictionary = [images valueForKey:@"standard_resolution"];
-        if (imageDictionary && (NSNull *)imageDictionary != [NSNull null]) {
-            NSString *tempURLString = [imageDictionary valueForKey:@"url"];
-            if (tempURLString && (NSNull *)tempURLString != [NSNull null]) {
-                urlString = tempURLString;
-            }
-        }
-    }
-    return [NSURL URLWithString:urlString];
-}
+// parseImageURL...
+```
 
-@end
+Check your work:
+
+MediaManager.m
+
+```objc
+for (NSDictionary *mediaDictionary in data) {
+    MediaObject *mediaObject = [[MediaObject alloc] initWithDictionary:mediaDictionary];
+    [mediaObjects addObject:mediaObject];
+
+    NSLog(@"username: %@", mediaObject.username);
+    NSLog(@"caption: %@", mediaObject.caption);
+    NSLog(@"imageURL: %@", mediaObject.imageURL);
+}
 ```
