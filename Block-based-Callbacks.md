@@ -7,7 +7,7 @@ MediaManager.h
 
 // Into this:
 
-- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSError *error))completionBlock;
+- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSString *errorString))completionBlock;
 
 ```
 
@@ -23,7 +23,7 @@ MediaManager.m
 
 // Into this:
 
-- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSError *error))completionBlock
+- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSString *errorString))completionBlock
 {
     // ...
 }
