@@ -1,6 +1,6 @@
 MediaManager.h
 
-````objc
+```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
 @property (nonatomic, strong) IBOutlet UITableView *tableView;
 @property (nonatomic, strong) MediaManager *mediaManager;
@@ -28,7 +28,7 @@ MediaManager.h
 
 - (void)updateContent
 {
-    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media, NSError *error) {
+    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media) {
 
         dispatch_sync(dispatch_get_main_queue(), ^{
 
@@ -36,7 +36,7 @@ MediaManager.h
                 self.mediaObjects = media;
                 [self.tableView reloadData];
             
-            } else if (error) {
+            } else {
                 UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"Uh Oh!"
                                                                  message:@"An error occurred"
                                                                 delegate:nil
