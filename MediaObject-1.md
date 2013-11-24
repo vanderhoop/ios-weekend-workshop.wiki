@@ -38,17 +38,23 @@ MediaObject.m
 MediaManager.m
 
 ```objc
-// Change this...
 
-if (httpResponse.statusCode == 200) {
-    NSLog(@"success! %@", dictionary);
-}
+- (void)fetchPopularMedia
+{
+    // ...
 
-// Into this:
+    // Change this:
+    if (httpResponse.statusCode == 200) {
+        NSLog(@"success! %@", dictionary);
+    }
 
-if (httpResponse.statusCode == 200) {
-    NSArray *media = [weakSelf mediaFromResponse:dictionary];
-    NSLog(@"success! %@", media);
+    // Into this:
+    if (httpResponse.statusCode == 200) {
+        NSArray *media = [weakSelf mediaFromResponse:dictionary];
+        NSLog(@"success! %@", media);
+    }
+
+    // ...
 }
 ```
 
@@ -57,7 +63,10 @@ if (httpResponse.statusCode == 200) {
 
 #pragma mark - Networking
 
-// ...
+- (void)fetchPopularMedia
+{
+    // ...
+}
 
 #pragma mark - Utilities
 
@@ -65,9 +74,11 @@ if (httpResponse.statusCode == 200) {
 {
     NSMutableArray * mediaObjects = [NSMutableArray array];
     
-    // If the response contains the key "data"
-    // Store it in an NSArray, loop through it and convert its contents (dictionaries)
-    // Into instances of the MediaObject class
+    // If the response contains the key "data", then 
+    //     store it in an NSArray
+    //     loop through it and convert its contents (dictionaries)
+    //     into instances of the MediaObject class
+    //     and add each new instance of the MediaObject class to the mediaObjects array
     // ...
 
     return mediaObjects;
