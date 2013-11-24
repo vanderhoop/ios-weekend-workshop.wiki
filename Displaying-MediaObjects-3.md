@@ -12,7 +12,7 @@
 
             if (media) {
                 self.mediaObjects = media;
-                [self.tableView reloadData];
+                [self.tableView reloadData]; // Add this line...
 
             } else if (error) {
                 UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"Uh Oh"
