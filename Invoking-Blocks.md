@@ -1,3 +1,10 @@
+```objc
+completionBlock(media, nil);
+
+completionBlock(nil, error);
+
+```
+
 Instead of NSLogging your errors and array, invoke your `completionBlock` and pass the error and array as arguments:
 
 ```objc
