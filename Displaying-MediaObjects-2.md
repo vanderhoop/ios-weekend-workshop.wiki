@@ -37,8 +37,8 @@ MediaManager.h
                 [self.tableView reloadData];
             
             } else if (error) {
-                UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"An Error Occurred"
-                                                                 message:error.localizedDescription
+                UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"Uh Oh!"
+                                                                 message:@"An error occurred"
                                                                 delegate:nil
                                                        cancelButtonTitle:@"Okay"
                                                        otherButtonTitles:nil];
