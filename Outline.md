@@ -81,3 +81,5 @@ WorkshopApp
 
 [Invoking Blocks](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Invoking-Blocks)
 
+[Displaying MediaObjects 1](https://github.com/alfiehanssen/ios-weekend-workshop/wiki/Displaying-MediaObjects-1)
+
