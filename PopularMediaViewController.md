@@ -12,10 +12,10 @@ Instantiate and add your `UIViewController` subclass to the view hierarchy:
     // Override point for customization after application launch.
     
     PopularMediaViewController *vc = [[PopularMediaViewController alloc] initWithNibName:@"PopularMediaViewController" bundle:nil];
+    vc.view.backgroundColor = [UIColor whiteColor];
     // UINavigationController *nc = [[UINavigationController alloc] initWithRootViewController:vc];
-    [self.window setRootViewController:nc];
+    [self.window setRootViewController:vc];
     
-    self.window.backgroundColor = [UIColor whiteColor];
     [self.window makeKeyAndVisible];
     return YES;
 }
