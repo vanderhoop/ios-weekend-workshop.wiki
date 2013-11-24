@@ -6,7 +6,8 @@ MediaObject.h
 @interface MediaObject : NSObject
 
 @property (nonatomic, strong) NSString *username;
-// Add properties for caption and imageURL here too
+// Add a "caption" property of type NSString here...
+// Add an imageURL property of type NSURL here...
 
 - (id)initWithDictionary:(NSDictionary *)dictionary;
 
@@ -25,9 +26,9 @@ MediaObject.m
     self = [super init];
     if (self) {
         
-        self.username = nil;
-        self.caption = nil;
-        self.imageURL = nil;
+        self.username = nil; // We'll fill in these values shortly...
+        self.caption = nil;  // ...
+        self.imageURL = nil; // ... 
     
     }
     return self;
@@ -37,12 +38,14 @@ MediaObject.m
 MediaManager.m
 
 ```objc
+// Change this...
+
 if (httpResponse.statusCode == 200) {
     NSLog(@"success! %@", dictionary);
 }
-```
 
-```objc
+// Into this:
+
 if (httpResponse.statusCode == 200) {
     NSArray *media = [weakSelf mediaFromResponse:dictionary];
     NSLog(@"success! %@", media);
