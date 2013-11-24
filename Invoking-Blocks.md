@@ -49,16 +49,3 @@ Instead of NSLogging your errors and array, invoke your `completionBlock` and pa
     [task resume];
 }
 ```
-
-And log the error and mediaArray arguments in your `completionBlock` in PopularMediaViewController:
-
-```objc
-- (void)updateContent
-{
-    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media, NSError *error) {
-
-        // NSLog media and error here...
-
-    }];
-}
-```
