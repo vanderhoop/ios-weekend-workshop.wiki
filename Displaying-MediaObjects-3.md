@@ -4,6 +4,31 @@
 
 // ...
 
+- (void)updateContent
+{
+    [self.mediaManager fetchPopularMediaWithCompletionBlock:^(NSArray *media) {
+
+        dispatch_sync(dispatch_get_main_queue(), ^{
+
+            if (media) {
+                self.mediaObjects = media;
+                [self.tableView reloadData];
+
+            } else if (error) {
+                UIAlertView * alert = [[UIAlertView alloc] initWithTitle:@"Uh Oh"
+                                                                 message:@"An error occurred"
+                                                                delegate:nil
+                                                       cancelButtonTitle:@"Okay"
+                                                       otherButtonTitles:nil];
+                [alert show];
+            }
+        });
+
+    }];
+}
+
+// ...
+
 #pragma mark - UITableView Datasource
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
