@@ -1,14 +1,15 @@
 ```objc
-completionBlock(media, nil);
+// On success:
+completionBlock(media);
 
-completionBlock(nil, errorString);
-
+// On failure:
+completionBlock(nil);
 ```
 
-Instead of NSLogging your errors and array, invoke your `completionBlock` and pass the errorString and array as arguments:
+Instead of NSLogging your errors and array, invoke your `completionBlock` and pass the media array or nil as arguments:
 
 ```objc
-- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media, NSString *errorString))completionBlock
+- (void)fetchPopularMediaWithCompletionBlock:(void (^)(NSArray *media))completionBlock
 {
     NSString * endpoint = [NSString stringWithFormat:@"%@%@", POPULAR_MEDIA_ENDPOINT, INSTAGRAM_CLIENT_ID];
     
