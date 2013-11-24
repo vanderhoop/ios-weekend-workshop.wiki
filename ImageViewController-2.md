@@ -1,3 +1,5 @@
+Set up the properties and connect the Interface Builder outlets...
+
 ImageViewController.h
 
 ```objc
