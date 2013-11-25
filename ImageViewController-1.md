@@ -33,7 +33,7 @@ PopularMediaViewController.m
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
     MediaObject *mediaObject = self.mediaObjects[indexPath.row];
-    ImageViewController *vc = [[ImageViewController alloc] initWithNibName:@"ImageViewController" bundle:Nil mediaObject:mediaObject];
+    ImageViewController *vc = [[ImageViewController alloc] initWithNibName:@"ImageViewController" bundle:nil mediaObject:mediaObject];
     [self.navigationController pushViewController:vc animated:YES];
 }
 ```
