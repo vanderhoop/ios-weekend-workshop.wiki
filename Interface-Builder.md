@@ -1,4 +1,4 @@
-Using Interface Builder, add a UITableView to your UIViewController and setup the `UITableView` `IBOutlet`.
+Using Interface Builder, add a UITableView to your UIViewController and setup the UITableView `IBOutlet`.
 
 ```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
