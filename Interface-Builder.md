@@ -1,12 +1,10 @@
-Setup the `UITableView` `IBOutlet`:
-
-![Interface Builder Library](http://alfiehanssen.com/images/ios-workshop/xib-library.png)
-
-![tableView xib](http://alfiehanssen.com/images/ios-workshop/tableview-xib.png)
+Using Interface Builder, add a UITableView to your UIViewController and setup the `UITableView` `IBOutlet`.
 
 ```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
+
 @property (nonatomic, strong) IBOutlet UITableView *tableView;
+
 @end
 ```
 
