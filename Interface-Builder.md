@@ -1,5 +1,7 @@
 Using Interface Builder, add a UITableView to your UIViewController and setup the UITableView `IBOutlet`.
 
+PopularMediaViewController.m
+
 ```objc
 @interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
 
@@ -15,29 +17,25 @@ Using Interface Builder, add a UITableView to your UIViewController and setup th
 Add the relevant `delegate` and `datasource` protocol methods:
 
 ```objc
-@interface PopularMediaViewController () <UITableViewDataSource, UITableViewDelegate>
-@property (nonatomic, strong) IBOutlet UITableView *tableView;
-@end
-
-@implementation PopularMediaViewController
+// ...
 
 #pragma mark - UITableView Delegate
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
-
+    // To be implemented
 }
 
 #pragma mark - UITableView Datasource
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
-
+    // To be implemented
 }
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
-
+    // To be implemented
 }
 
 @end
