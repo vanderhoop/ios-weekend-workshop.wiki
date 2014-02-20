@@ -1,29 +1,28 @@
 [Instagram API](http://instagram.com/developer/endpoints/media/#get_media_popular)
 
 ```objc
-#define POPULAR_MEDIA_ENDPOINT @"https://api.instagram.com/v1/media/popular?client_id="
-#define INSTAGRAM_CLIENT_ID @"5609d2fb2bf74d749716bd00a9090e5e"
-
-// The Instagram "popular media" endpoint we're hitting is documented here:
-// http://instagram.com/developer/endpoints/media/#get_media_popular
+static const NSString *InstagramEndpoint = @"https://api.instagram.com/v1/media/popular?client_id=5609d2fb2bf74d749716bd00a9090e5e";
 
 @implementation MediaManager
 
-#pragma mark - Networking
+// ...
 
-- (void)fetchPopularMedia
+- (void)fetchPopularMediaWithCompletionBlock:(void (^)(BOOL success))completionBlock
 {
-    NSString * endpoint = [NSString stringWithFormat:@"%@%@", POPULAR_MEDIA_ENDPOINT, INSTAGRAM_CLIENT_ID];
-    
-    NSURL *URL = [NSURL URLWithString:endpoint];
-    
-    // Use an NSURLSessionDataTask to asynchronously fetch JSON from Instagram's "popular media" endpoint
-    
-    __weak MediaManager * weakSelf = self;
+    NSURL *URL = [NSURL URLWithString:InstagramEndpoint];
     NSURLSession *session = [NSURLSession sharedSession];
-    NSURLSessionDataTask *task = [session dataTaskWithURL:URL 
-                                        completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
-        NSLog(@"Response: %@", response);        
+    NSURLSessionDataTask *task = [session dataTaskWithURL:URL completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
+
+        NSHTTPURLResponse *httpResponse = (NSHTTPURLResponse *)response;
+        if (httpResponse.statusCode == 200) 
+        {
+            completionBlock(YES);
+        } 
+        else 
+        {
+            completionBlock(NO);
+        }
+        
     }];
     [task resume];
 }
@@ -31,8 +30,6 @@
 @end
 ```
 
-[NSURL Class Ref](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSURL_Class/Reference/Reference.html)  
-[NSURLSession Class Ref](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSURLSession_class/Introduction/Introduction.html)  
 [NSURLSessionDataTask Class Ref](https://developer.apple.com/librarY/mac/documentation/Foundation/Reference/NSURLSessionDataTask_class/Reference/Reference.html)  
+[NSHTTPURLResponse](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSHTTPURLResponse_Class/Reference/Reference.html)  
 [NSURLResponse Class Ref](https://developer.apple.com/library/mac/documentation/cocoa/reference/foundation/classes/NSURLResponse_Class/Reference/Reference.html)  
-[NSError Class Ref](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSError_Class/Reference/Reference.html)  
