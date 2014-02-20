@@ -8,6 +8,10 @@ PopularMediaViewController.m
 @property (nonatomic, strong) IBOutlet UITableView *tableView;
 
 @end
+
+@implementation PopularMediaViewController
+
+// ...
 ```
 
 Using Interface Builder, add a UITableView to your UIViewController's view and make 3 connections between the xib file and your class file (one for the property and one for each protocol).
