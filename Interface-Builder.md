@@ -1,4 +1,4 @@
-Using Interface Builder, add a UITableView to your UIViewController and setup the UITableView `IBOutlet`.
+Add a new UITableView property to PopularMediaViewController and make PopularMediaViewController implement the UITableViewDataSource and UITableViewDelegate protocols.
 
 PopularMediaViewController.m
 
@@ -10,11 +10,9 @@ PopularMediaViewController.m
 @end
 ```
 
-[UITableView Class Ref](https://developer.apple.com/Library/ios/documentation/UIKit/Reference/UITableView_Class/Reference/Reference.html)  
-[UITableView Delegate Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDelegate_Protocol/Reference/Reference.html#//apple_ref/occ/intf/UITableViewDelegate)  
-[UITableView Datasource Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDataSource_Protocol/Reference/Reference.html)  
+Using Interface Builder, add a UITableView to your UIViewController's view and make 3 connections between the xib file and your class file (one for the property and one for each protocol).
 
-Add the relevant `delegate` and `datasource` protocol methods:
+Next, add the relevant `delegate` and `datasource` protocol methods:
 
 ```objc
 // ...
@@ -40,3 +38,7 @@ Add the relevant `delegate` and `datasource` protocol methods:
 
 @end
 ```
+
+[UITableView Class Ref](https://developer.apple.com/Library/ios/documentation/UIKit/Reference/UITableView_Class/Reference/Reference.html)  
+[UITableView Delegate Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDelegate_Protocol/Reference/Reference.html#//apple_ref/occ/intf/UITableViewDelegate)  
+[UITableView Datasource Protocol Ref](https://developer.apple.com/library/ios/documentation/uikit/reference/UITableViewDataSource_Protocol/Reference/Reference.html)  
